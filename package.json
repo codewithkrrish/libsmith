@@ -1,0 +1,74 @@
+{
+  "author": "Krrish <codewithkrrish7@gmail.com>",
+  "bugs": {
+    "url": "https://github.com/codewithkrrish/libsmith/issues"
+  },
+  "description": "A zero-config TypeScript library starter — tsup dual ESM/CJS builds, Vitest, ESLint + Prettier, TypeDoc, and GitHub Actions CI + npm publish, ready to rename and ship.",
+  "devDependencies": {
+    "@eslint/js": "^9.28.0",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^3.2.0",
+    "eslint": "^9.28.0",
+    "globals": "^16.2.0",
+    "prettier": "^3.5.3",
+    "tsup": "^8.4.0",
+    "typedoc": "^0.28.5",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.33.0",
+    "vitest": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/codewithkrrish/libsmith#readme",
+  "keywords": [
+    "typescript",
+    "library",
+    "starter",
+    "template",
+    "tsup",
+    "vitest",
+    "eslint",
+    "prettier",
+    "typedoc"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "name": "libsmith",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codewithkrrish/libsmith.git"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "docs": "typedoc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prepublishOnly": "npm run build",
+    "setup": "node scripts/setup.mjs",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}
